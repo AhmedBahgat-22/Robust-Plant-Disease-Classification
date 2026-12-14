@@ -1,0 +1,27 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "sklearn": "1.6.1",
+  "PIL": "13.0.0",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "epochs": 5,
+  "batch_size": 64,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "seeds": [
+    2026,
+    11,
+    23
+  ],
+  "brightness_probability": 0.5,
+  "brightness_range": [
+    0.65,
+    1.35
+  ],
+  "timestamp_utc": "2026-12-13T09:34:43.910749+00:00"
+}

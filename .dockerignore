@@ -1,0 +1,13 @@
+.git
+.venv
+__pycache__
+notebooks
+history
+docs
+tests
+*.ipynb
+results/*.csv
+results/*.png
+results/*.json
+results/*seed11*.pth
+results/*seed23*.pth
