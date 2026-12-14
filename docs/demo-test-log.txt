@@ -1,0 +1,11 @@
+PASS: synthetic image, brightness 0.5
+PASS: synthetic image, brightness 1.0
+PASS: synthetic image, brightness 1.5
+PASS: invalid input rejection; both saved checkpoints and architecture loaded
+E1 seed 11: n=3639, accuracy=0.994504, macro-F1=0.993008 PASS
+E1 seed 23: n=3639, accuracy=0.993130, macro-F1=0.992441 PASS
+E1 seed 2026: n=3639, accuracy=0.992580, macro-F1=0.990761 PASS
+E2 seed 11: n=3639, accuracy=0.990382, macro-F1=0.988827 PASS
+E2 seed 23: n=3639, accuracy=0.995328, macro-F1=0.994493 PASS
+E2 seed 2026: n=3639, accuracy=0.994504, macro-F1=0.993296 PASS
+PASS: saved test prediction tables are consistent with clean metric summary

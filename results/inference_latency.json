@@ -1,0 +1,8 @@
+{
+  "median_ms": 9.85418599998411,
+  "n": 20,
+  "warmup": 5,
+  "batch_size": 1,
+  "device": "CPU",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39"
+}

@@ -1,0 +1,9 @@
+{
+  "run": "E2-seed2026",
+  "checkpoint": "E2_seed2026_best.pth",
+  "image_id": "8047006e-1d4a-43cb-9637-037ca85855ba___RS_Late.B 7132.JPG",
+  "image_sha256": "37acb7cb8b56f820b8ff1999fe431cbdd4964f218e162fb7fb6781bad10f10bb",
+  "true_label": "Tomato___Late_blight",
+  "predicted_label": "Tomato___Late_blight",
+  "confidence": 0.9999899864196777
+}

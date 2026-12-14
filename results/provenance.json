@@ -1,0 +1,16 @@
+{
+  "git_manifest_commit": "7ed7b2003c59e18f31146a248247850bda0b71fb",
+  "manifest_blob_shas": {
+    "manifest_train_v2.csv": "9ae2a363bd34eba582a900d78d42187894bc5382",
+    "manifest_val_v2.csv": "8eac89bde906cb5d5f07a9fdb0b176187388ff2b",
+    "manifest_test_v2.csv": "3fc4faeabacc3e725bb3c213ba02fd09b1f7c084"
+  },
+  "dataset_repo": "mohanty/PlantVillage",
+  "dataset_revision_requested": "9e97599868962bd0079b8db4b7f1efa9185fa1e7",
+  "train": 11607,
+  "val": 2901,
+  "test": 3639,
+  "test_unique_sha256": 3638,
+  "near_duplicate_diagnostic_ran": true,
+  "research_note": "Biological leaf-independence is not guaranteed by image SHA-256 or pHash."
+}
