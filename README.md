@@ -8,7 +8,7 @@ A controlled deep learning study on tomato-leaf classification using PyTorch and
 
 A custom responsive HTML/CSS/JavaScript interface with FastAPI and PyTorch. Upload a tomato leaf, adjust brightness (0.50–1.50), compare the E1/E2 predictions and top three softmax scores, and optionally supply the reference label.
 
-**Public deployment status:** Not deployed. This repository currently contains the application source and selected measured results. The trained checkpoints and complete executed notebook are in the separate course package and still need to be transferred. The application requires the actual seed-2026 checkpoints, not randomly initialized models.
+**Public deployment status:** Not deployed. This repository currently contains the application source and selected measured results. The three checkpoint notebooks (including saved Checkpoint 3 outputs), frozen split manifests, measured evaluation tables, six original training histories and notebook-rendered figures are available here. The six trained weights, full unabridged notebook originals and other binary course artifacts remain in the original package. The application requires the actual seed-2026 checkpoints, not randomly initialized models.
 
 ### Local demo
 
@@ -46,7 +46,7 @@ PlantVillage tomato color subset, ten inherited labels. Frozen image-level split
 
 Mean paired four-stress gain: **+0.0971 (9.71 percentage points)**; sample SD 0.0130. Stress factors: 0.50, 0.75, 1.25 and 1.50. The numerical objectives were met for synthetic brightness on this split.
 
-[Measured per-seed results](results/final_comparison_by_seed.csv) · [Recorded environment](results/environment_and_config.json)
+[Measured per-seed results](results/final_comparison_by_seed.csv) · [Recorded environment](results/environment_and_config.json) · [Clean metrics](results/clean_test_metrics.csv) · [Stress metrics](results/brightness_stress_metrics.csv) · [Training runs](results/training_runs.csv) · [Notebook-rendered figures](results/notebook_figures/) · [Archived verification](docs/VERIFICATION.md)
 
 ### Development checkpoints
 
@@ -65,7 +65,10 @@ The raw dataset is not redistributed. Original six training runs took about 22.8
 | Location | Contents |
 |---|---|
 | `web/` | Responsive web interface and checkpoint inference API |
-| `results/` | Available measured result tables and recorded configuration |
+| `results/` | Measured result tables, six byte-verified training histories, figures and recorded configuration |
+| `notebooks/` | Checkpoint 1, 2 and 3 notebook archives |
+| `data/manifests/` | Three frozen split manifests |
+| `tests/` | CPU API smoke test (requires original model weights) |
 | `quick_inference.py` | Single-image inference (requires checkpoint) |
 | `reproduce_and_verify.py` | Offline metric audit (requires saved prediction CSV) |
 | `Dockerfile` | CPU deployment configuration |
